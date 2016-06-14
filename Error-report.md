@@ -1,4 +1,4 @@
-* Cannot find module 'mongodb/node_modules/bson'
+### * Cannot find module 'mongodb/node_modules/bson'
 
 On Linux:
 ```
@@ -17,5 +17,6 @@ rm -rf node_modules
 npm install
 ```
 
-* no such file or directory, open 'key/key.pem'
+### * no such file or directory, open 'key/key.pem'
+
 It takes if the ssl key is not set.
